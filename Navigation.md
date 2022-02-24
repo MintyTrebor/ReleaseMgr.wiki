@@ -11,4 +11,8 @@ Depending on your configuration a series of buttons will displayed which allow y
   
 ![buttons](https://github.com/MintyTrebor/ReleaseMgr/blob/main/images/Buttons.png)  
   
+The plugin auto detects if you are using and SBC and Team Gloomy firmware, and will display the relevant information automatically. When a Team Gloomy firmware is identified a second selection of Gloomy firmware releases will be displayed.  
+  
+![Splash Screen Gloomy](https://github.com/MintyTrebor/ReleaseMgr/blob/main/images/SplashScreenGloomy.png)
+  
 _*Files will download to you local machine. You must follow the standard updating procedure to update your configuration._  
