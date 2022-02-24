@@ -8,6 +8,6 @@ The plugin currently supports RRF, DSF (SBC), and Team Gloomy releases.
   
 ## Disclaimer:  
  All information provided in ReleaseMgr is indicative and should not be taken out of context. You should not solely rely on ReleaseMgr for evaluating the impact of updating your current firmware/software.  
-**All release notes should be read in full before updating!**
-**You are fully responsible for the consequences of updating your firmware.**
+**All release notes should be read in full before updating!**  
+**You are fully responsible for the consequences of updating your firmware.**  
 *Superseded Beta and RC firmware versions are not generally supported, and using them is at your own risk.*
