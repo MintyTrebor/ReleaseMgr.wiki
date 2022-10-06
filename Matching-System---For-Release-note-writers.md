@@ -2,9 +2,6 @@
   
 ● The plugin identifies Hardware Info lines in the Release Notes by looking for instances of square brackets containing a text string. `[xxxxxxxx]`  
 ● The text string inside the brackets is a human readable version of the `shortName` from the Object Model. For ease of reference we will identify this string as `rnName` going formward.  eg: `[rnName]`  
-  
-_Note: The use of [] in other text may on rare occasions trigger an incorrect match._   
-  
 ● The `rnName` is defined in a [dataset](https://github.com/MintyTrebor/ReleaseMgr/blob/main/RelMgrData/RelMgrData.json) that links the Object Model `shortName` to the `rnName`.  
 ● Multiple `rnNames` can be assigned to a single `shortName`. A `shortName` can only exist once in the dataset.  
 ● A `rnName` can also be used to map multiple `shortNames` into groups or categories.  
