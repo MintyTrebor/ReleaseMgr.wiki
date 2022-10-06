@@ -35,7 +35,7 @@ _Note: `rnNames` cannot contain the ‘ + ‘ symbol in the JSON [dataset](https
 # Validating Release Notes  
   
 ● When the global variable `releaseMgrDuet` is set to `true`, a hidden Release Note Compliance Assessment report is made available. The report will detail which Hardware Info lines from the selected release's Release Note will match with the current JSON [dataset](https://github.com/MintyTrebor/ReleaseMgr/blob/main/RelMgrData/RelMgrData.json).  
-● Items in _red_ will never match with the current [dataset](https://github.com/MintyTrebor/ReleaseMgr/blob/main/RelMgrData/RelMgrData.json), and therefore you must decide to change the Release Note text, update the [dataset](https://github.com/MintyTrebor/ReleaseMgr/blob/main/RelMgrData/RelMgrData.json), or ignore.  
+● Items in _red_ will _**never**_ match with the current [dataset](https://github.com/MintyTrebor/ReleaseMgr/blob/main/RelMgrData/RelMgrData.json), and therefore you must decide to change the Release Note text, update the [dataset](https://github.com/MintyTrebor/ReleaseMgr/blob/main/RelMgrData/RelMgrData.json), or ignore.  
 ● Items in _green_ will match using the current [dataset](https://github.com/MintyTrebor/ReleaseMgr/blob/main/RelMgrData/RelMgrData.json).  
 
 ![image](https://user-images.githubusercontent.com/26109080/194244154-dca5a862-0977-43d5-aa0a-3f1fe47923f5.png)
