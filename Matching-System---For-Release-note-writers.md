@@ -5,7 +5,7 @@
   
 _Note: The use of [] in other text may on rare occasions trigger an incorrect match._   
   
-● The `rnName` is defined in a [dataset](https://github.com/MintyTrebor/ReleaseMgr/blob/main/RelMgrData/RelMgrData.json) that links the Object Model `shortName `to the `rnName`.  
+● The `rnName` is defined in a [dataset](https://github.com/MintyTrebor/ReleaseMgr/blob/main/RelMgrData/RelMgrData.json) that links the Object Model `shortName` to the `rnName`.  
 ● Multiple `rnNames` can be assigned to a single `shortName`. A `shortName` can only exist once in the dataset.  
 ● A `rnName` can also be used to map multiple `shortNames` into groups or categories.  
 ● The [dataset](https://github.com/MintyTrebor/ReleaseMgr/blob/main/RelMgrData/RelMgrData.json) is in JSON format and is downloaded from the [GitHub Repo](https://github.com/MintyTrebor/ReleaseMgr/blob/main/RelMgrData/RelMgrData.json) when the plugin loads in the users browser. This means that `rnNames` can be updated/added as required, without the need to update the plugin code. 
@@ -24,14 +24,13 @@ The image below shows a match being made with a Duet2 Wifi Board and the corrspo
 2: `[rnName][rnName]` xxxxxxxxxxxx  
 3: `[rnName + rnName + rnName]` xxxxxxxxxxxxx  
 ● Condition 1 is a simple single instance of a `rnName`.  
-● Condition 2 is an OR condition where the current users HW configuration can be matched to either or both `rnNames`.  
-● Condition 3 is an AND condition where all instances of `rnName` must be matched in the current HW configuration.  
-● For example a HW Info line containing `[Duet 3 + EXP1XD]` would only apply to Duet 3 boards with the EXP1XD tool board.  
+● Condition 2 is an **_OR_** condition where the current users Hardware configuration can be matched to either or both `rnNames`.  
+● Condition 3 is an _**AND**_ condition where all instances of `rnName` must be matched in the current Hardware configuration.  
+● For example a Hardware Info line containing `[Duet 3 + EXP1XD]` would only apply to Duet 3 boards with the EXP1XD tool board.  
 ● This structure allows for many different combinations, and maintains human readability, whilst allowing the plugin to match with a high degree of accuracy.  
-● When using `[rnName in standalone mode]` and the plugin detects an SBC is present, the matching procedure will bypass its normal matching checks.  
-● If no SBC is present the matching proceedure will ignore `in standalone mode` and match on the `rnName` component as standard.  
+● When using `[rnName in standalone mode]` and the plugin detects an SBC is present, the matching procedure will bypass its normal matching checks. If no SBC is present the matching procedure will ignore `in standalone mode` and match on the `rnName` component as standard.  
   
-_Note: `rnNames` cannot contain the ‘ + ‘ symbol in the JSON [dataset](https://github.com/MintyTrebor/ReleaseMgr/blob/main/RelMgrData/RelMgrData.json), this character is reserved for use only in the RN to identify AND conditions._  
+_Note: `rnNames` cannot contain the ‘ + ‘ symbol in the JSON [dataset](https://github.com/MintyTrebor/ReleaseMgr/blob/main/RelMgrData/RelMgrData.json), this character is reserved for use only in the Release Notes to identify **_AND_** conditions._  
   
 # Validating Release Notes  
   
