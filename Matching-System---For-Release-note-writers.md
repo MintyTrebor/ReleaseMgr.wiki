@@ -9,7 +9,7 @@
   
 ● In the [dataset](https://github.com/MintyTrebor/ReleaseMgr/blob/main/RelMgrData/RelMgrData.json) the following structure is used. `{shortName: “<OM shortName>”, rnName: [“<rnName>”,”<rnName>”]}`  
 ● For example below is the line for a Duet2 Wifi Board:  
-`{"shortName": "2WiFi", "rnNames": ["Duet 2 Wifi", "Duet 2 and DueX", "Duet 2 WiFi and Duet 3 Mini 5+ WiFi", "Duet 2 WiFi/Ethernet", "Duet 2", "Duet"]},`   
+`{"shortName": "2WiFi", "rnNames": ["Duet 2 Wifi", "Duet 2 and DueX", "Duet 2 WiFi and Duet 3 Mini 5 WiFi", "Duet 2 WiFi/Ethernet", "Duet 2", "Duet"]},`   
 The image below shows a match being made with a Duet2 Wifi Board and the corrsponding [Duet2 WiFi/Ethernet] HW Info line in the release notes.  
 ![image](https://user-images.githubusercontent.com/26109080/194238565-6e465856-002d-4645-a5cb-2a719a28d53d.png)  
   
