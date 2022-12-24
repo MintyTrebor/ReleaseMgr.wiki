@@ -16,14 +16,16 @@ The image below shows a match being made with a Duet2 Wifi Board and the corrspo
   
 # Conditionality  
   
-● A HW Info Line in a RN can follow any combination of the following 3 patterns:  
+● A HW Info Line in a RN can follow any combination of the following 4 patterns:  
 1: `[rnName]` xxxxxxxxxxxxxxx  
 2: `[rnName][rnName]` xxxxxxxxxxxx  
 3: `[rnName + rnName + rnName]` xxxxxxxxxxxxx  
+4: `[rnName - xxxxxxxxxx]`  
 ● Condition 1 is a simple single instance of a `rnName`.  
 ● Condition 2 is an **_OR_** condition where the current users Hardware configuration can be matched to either or both `rnNames`.  
 ● Condition 3 is an _**AND**_ condition where all instances of `rnName` must be matched in the current Hardware configuration.  
-● For example a Hardware Info line containing `[Duet 3 + EXP1XD]` would only apply to Duet 3 boards with the EXP1XD tool board.  
+  For example a Hardware Info line containing `[Duet 3 + EXP1XD]` would only apply to Duet 3 boards with the EXP1XD tool board.  
+● Condition 4 is an _**IGNORE**_ condition where everything after & including ' - ' is ignored in the matching routine.  
 ● This structure allows for many different combinations, and maintains human readability, whilst allowing the plugin to match with a high degree of accuracy.  
 ● When using `[rnName in standalone mode]` and the plugin detects an SBC is present, the matching procedure will bypass its normal matching checks. If no SBC is present the matching procedure will ignore `in standalone mode` and match on the `rnName` component as standard.  
   
